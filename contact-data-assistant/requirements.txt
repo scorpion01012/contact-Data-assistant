@@ -1,0 +1,19 @@
+# Baseline requirements.
+#
+# RECOMMENDED: once everything works on your current laptop, run this instead
+# to capture the EXACT versions that are working for you right now:
+#
+#     pip freeze > requirements.txt
+#
+# That guarantees the new computer gets identical, already-tested versions
+# instead of pip resolving fresh ones that might conflict (like we saw with
+# sqlalchemy / gradio / huggingface_hub earlier).
+
+python-dotenv
+pandas
+gradio
+llama-index
+llama-index-llms-anthropic
+llama-index-embeddings-huggingface
+huggingface_hub
+sentence-transformers

@@ -1,0 +1,6 @@
+venv/
+my_env/
+__pycache__/
+*.env
+.DS_Store
+citizen_index/
